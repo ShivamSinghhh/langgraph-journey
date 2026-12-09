@@ -24,3 +24,4 @@ print("Similarity Scores:", similarity_scores)
 print(list(enumerate(similarity_scores)))
 index, score = max(enumerate(similarity_scores), key=lambda x: x[1])
 print(f"Most Similar Document Index: {index}, Score: {score} and the content is {documents[index]}")
+  

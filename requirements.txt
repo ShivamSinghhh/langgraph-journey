@@ -28,3 +28,4 @@ python-dotenv
 #Machine learning utitlities
 numpy < 2.0.0
 scikit-learn
+streamlit
